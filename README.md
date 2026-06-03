@@ -1,6 +1,6 @@
 # Sistema-de-Cadastro-C
 
-Projeto desenvolvido em Linguagem C para praticar conceitos fundamentais de programação.
+Projeto desenvolvido em Linguagem C através do Visual Studio Code para praticar conceitos fundamentais de programação.
 
 ## Funcionalidades
 
